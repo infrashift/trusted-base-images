@@ -2,43 +2,43 @@
   "ubi9": {
     "standard": {
       "base": "registry.access.redhat.com/ubi9",
-      "amd64": { "digest": "sha256:c1f105254b12a7cc676508c7e676d37125fc5c330fe2c1ce5a0cd693fa66ce8e" },
-      "arm64": { "digest": "sha256:e26edbdb978880abfa1d0ffd0af518540aa9259202a2e42e45b4d6ebac8bc256" }
+      "amd64": { "digest": "sha256:0101e9eef89921460f0a0d35d32eac85f4197b184b7bf110ef49692d48ca5b90" },
+      "arm64": { "digest": "sha256:141b362ee5b9387cc1cf35ee5fdd5d2c8887eb070f46b4ab42770aef54f23426" }
     },
     "minimal": {
       "base": "registry.access.redhat.com/ubi9-minimal",
-      "amd64": { "digest": "sha256:5c9e61f364f90de936dae884069044e372a1441288203d83f40783d633244b2f" },
-      "arm64": { "digest": "sha256:fc0015cab5a79af84baa23f96c34f2673ce79c15dfd9f4aac852617167375dd5" }
+      "amd64": { "digest": "sha256:ad46a275b07f104fed21342bb7c84928d966aaf1d3dd280e384f734b6db8ad8d" },
+      "arm64": { "digest": "sha256:d2f7dc444d3eb41ca947c4942fb1adcc97cc6ec44544461738a32d265305f17a" }
     },
     "micro": {
       "base": "registry.access.redhat.com/ubi9-micro",
-      "amd64": { "digest": "sha256:7325ffb45d8401b227033dc26c567e138c919731ed2f8119e921ddba71835f87" },
-      "arm64": { "digest": "sha256:0925d6b17e753c1595e272224bce5d017b285510bec597b19a5821061080f786" }
+      "amd64": { "digest": "sha256:6e5529ed4ca394a3cfbed2ea2cff0615b69b401a4e5d66d71364ec380634db10" },
+      "arm64": { "digest": "sha256:4d31030f31dbe2c812eef22b8ac14c3ab1ff1bf43303e26e6d36b495aa2c4349" }
     },
     "init": {
       "base": "registry.access.redhat.com/ubi9-init",
-      "amd64": { "digest": "sha256:2da73d427391a763ebbdff5cfabab43cfe720324193e88a10730a8896ac6ff17" },
-      "arm64": { "digest": "sha256:cf1926bb3316b7d99d8e3775da2edd2063ac0272263e532a75bf3da8bb9a04ff" }
+      "amd64": { "digest": "sha256:3bf2a9c3666a97532f599331abdb25c2426550d95ff2d3f5a160125d4f7a4199" },
+      "arm64": { "digest": "sha256:0b09abe563f923188a44880e823dc7102fafa71f3e7306d4a6816af7755ed98f" }
     },
-    "updated": "2026-10-28",
-    "reason": "ubi9-standard: upstream refresh found by the drift check"
+    "updated": "2026-12-05",
+    "reason": "ubi9-init, ubi9-micro, ubi9-minimal, ubi9-standard: upstream refresh found by the drift check"
   },
   "ubi10": {
     "minimal": {
       "base": "registry.access.redhat.com/ubi10-minimal",
-      "amd64": { "digest": "sha256:eed1fd1de97f2638206c08969b875434b02488ce566e4a9fbfdb7922b1798140" },
-      "arm64": { "digest": "sha256:d4e1b8befc9bb906d4b63cccb25a516ba7fdb053ee7b527e8d9c3e836fdb27a6" }
+      "amd64": { "digest": "sha256:2cf29377974d8deebcedfcdcaba318f8cfbf3bd553f94aaa26d0341ae45368ce" },
+      "arm64": { "digest": "sha256:ba08cc142c3466fd2485f9d3a688eb4830076dbd6484446db13d562f3e832a6c" }
     },
-    "updated": "2026-10-27",
-    "reason": "ubi10-minimal: upstream refresh to pick up patched packages"
+    "updated": "2026-12-05",
+    "reason": "ubi10-minimal: upstream refresh found by the drift check"
   },
   "fedora43": {
     "minimal": {
       "base": "registry.fedoraproject.org/fedora-minimal",
-      "amd64": { "digest": "sha256:33c92f0e8b91f85d9f6ef8c309362abca1a607a0b8dfbe0544b3e963881b088a" },
-      "arm64": { "digest": "sha256:2d91e26e9de92184aaea18be98389a885e688f0f8e784bcde5e76f2b72954127" }
+      "amd64": { "digest": "sha256:31164e0b11496b62a2bac73d9f00a23dde858e08e58ced413628ff6931d1f8d7" },
+      "arm64": { "digest": "sha256:c31abee32ff9c78e9e43bafd2a83ac97a4ef245a650c0e947a93cacdaa4cd6a3" }
     },
-    "updated": "2026-10-28",
+    "updated": "2026-12-05",
     "reason": "fedora43-minimal: upstream refresh found by the drift check"
   }
 }
