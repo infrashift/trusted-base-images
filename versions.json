@@ -12,16 +12,16 @@
     },
     "micro": {
       "base": "registry.access.redhat.com/ubi9-micro",
-      "amd64": { "digest": "sha256:7325ffb45d8401b227033dc26c567e138c919731ed2f8119e921ddba71835f87" },
-      "arm64": { "digest": "sha256:0925d6b17e753c1595e272224bce5d017b285510bec597b19a5821061080f786" }
+      "amd64": { "digest": "sha256:f9040e09c09956e5088ccecfd1fcffc0b10c30c87eef3c4e0e41bffb3c13c558" },
+      "arm64": { "digest": "sha256:6ef931ae4abc613b52eed73a31f678c1671ebc84cce892d81b9c04de4974d0ec" }
     },
     "init": {
       "base": "registry.access.redhat.com/ubi9-init",
       "amd64": { "digest": "sha256:2da73d427391a763ebbdff5cfabab43cfe720324193e88a10730a8896ac6ff17" },
       "arm64": { "digest": "sha256:cf1926bb3316b7d99d8e3775da2edd2063ac0272263e532a75bf3da8bb9a04ff" }
     },
-    "updated": "2026-10-28",
-    "reason": "ubi9-standard: upstream refresh found by the drift check"
+    "updated": "2026-12-26",
+    "reason": "ubi9-micro: upstream refresh to pick up patched glibc (CVE-2026-136270, CVE-2026-146838)"
   },
   "ubi10": {
     "minimal": {
