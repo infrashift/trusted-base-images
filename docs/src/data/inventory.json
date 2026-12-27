@@ -2906,14 +2906,14 @@
     "status": "trusted",
     "tags": [
       {
-        "tag": "6c0d95c-amd64",
+        "tag": "916f043-amd64",
         "arch": "amd64",
-        "digest": "sha256:f024088541e1220e3809020f238809cc048cb5e5123527e26e39a11d75440efe"
+        "digest": "sha256:c7a7021b7bfadc05273e88da80a8a108b38f02c9497a5659dd8d9ea76fa99f1b"
       },
       {
-        "tag": "6c0d95c-arm64",
+        "tag": "916f043-arm64",
         "arch": "arm64",
-        "digest": "sha256:4f93842687d19ffa7abf51233bc538bf4e0783f6e11a6a6990114949214aefb7"
+        "digest": "sha256:34947525f4201838c4401d582beb485fa763530ba75260bffe81fe776f847774"
       },
       {
         "tag": "sha256-04cd7da1ebad5f6a5545ad4c8675aea05548ad1623b706cc8c243ab866f4cce3",
@@ -2938,7 +2938,7 @@
       {
         "tag": "latest",
         "type": "manifest-list",
-        "digest": "sha256:7e508a2e662514790147d89553ef62ad744e191680df061aa3efcfab48cb25af"
+        "digest": "sha256:6a4941ca73ea7a8b0fe609da71062b85517115dbfc6ca877698a8a882e1537d1"
       },
       {
         "tag": "20260216",
@@ -3109,6 +3109,41 @@
         "tag": "sha256-7e508a2e662514790147d89553ef62ad744e191680df061aa3efcfab48cb25af.sig",
         "type": "manifest-list",
         "digest": "sha256:1999498b4f537bdd0bb44a8da143ae8275df4e8488dab0e835d541dfeed2f21e"
+      },
+      {
+        "tag": "sha256-c7a7021b7bfadc05273e88da80a8a108b38f02c9497a5659dd8d9ea76fa99f1b",
+        "type": "manifest-list",
+        "digest": "sha256:c7a7021b7bfadc05273e88da80a8a108b38f02c9497a5659dd8d9ea76fa99f1b"
+      },
+      {
+        "tag": "sha256-c7a7021b7bfadc05273e88da80a8a108b38f02c9497a5659dd8d9ea76fa99f1b.att",
+        "type": "manifest-list",
+        "digest": "sha256:a42c8e16c1092ca0052397ced5060c0588613c91c3af7bed8296dee65461be4b"
+      },
+      {
+        "tag": "sha256-34947525f4201838c4401d582beb485fa763530ba75260bffe81fe776f847774",
+        "type": "manifest-list",
+        "digest": "sha256:34947525f4201838c4401d582beb485fa763530ba75260bffe81fe776f847774"
+      },
+      {
+        "tag": "sha256-34947525f4201838c4401d582beb485fa763530ba75260bffe81fe776f847774.att",
+        "type": "manifest-list",
+        "digest": "sha256:6ad15c6b3a6d9262db44f258b4e0e8f70fdc001a9beef1be8c65505dbf611511"
+      },
+      {
+        "tag": "20261227",
+        "type": "manifest-list",
+        "digest": "sha256:6a4941ca73ea7a8b0fe609da71062b85517115dbfc6ca877698a8a882e1537d1"
+      },
+      {
+        "tag": "916f043",
+        "type": "manifest-list",
+        "digest": "sha256:6a4941ca73ea7a8b0fe609da71062b85517115dbfc6ca877698a8a882e1537d1"
+      },
+      {
+        "tag": "sha256-6a4941ca73ea7a8b0fe609da71062b85517115dbfc6ca877698a8a882e1537d1.sig",
+        "type": "manifest-list",
+        "digest": "sha256:e0568b69f3ffbc6fe81e83441dbb0b4d4ca328e394d71d75b0ba1918a90611b2"
       }
     ],
     "cves": {
@@ -3116,38 +3151,38 @@
       "high": [],
       "medium": [
         {
-          "id": "CVE-2026-102010",
+          "id": "CVE-2026-115819",
+          "package": "glibc",
+          "fixedIn": null
+        },
+        {
+          "id": "CVE-2026-121757",
+          "package": "glibc",
+          "fixedIn": null
+        },
+        {
+          "id": "CVE-2026-121758",
+          "package": "glibc",
+          "fixedIn": null
+        },
+        {
+          "id": "CVE-2026-124024",
+          "package": "glibc",
+          "fixedIn": null
+        },
+        {
+          "id": "CVE-2026-125709",
           "package": "libgcc",
+          "fixedIn": null
+        },
+        {
+          "id": "CVE-2026-148716",
+          "package": "glibc",
           "fixedIn": null
         },
         {
           "id": "CVE-2026-56391",
           "package": "coreutils-single",
-          "fixedIn": null
-        },
-        {
-          "id": "CVE-2026-8674",
-          "package": "glibc",
-          "fixedIn": null
-        },
-        {
-          "id": "CVE-2026-86805",
-          "package": "glibc",
-          "fixedIn": null
-        },
-        {
-          "id": "CVE-2026-89092",
-          "package": "glibc",
-          "fixedIn": null
-        },
-        {
-          "id": "CVE-2026-95619",
-          "package": "libgcc",
-          "fixedIn": null
-        },
-        {
-          "id": "CVE-2026-95818",
-          "package": "glibc",
           "fixedIn": null
         }
       ],
@@ -3170,6 +3205,16 @@
         {
           "id": "CVE-2023-50495",
           "package": "ncurses-base",
+          "fixedIn": null
+        },
+        {
+          "id": "CVE-2026-100290",
+          "package": "glibc",
+          "fixedIn": null
+        },
+        {
+          "id": "CVE-2026-126765",
+          "package": "glibc",
           "fixedIn": null
         },
         {
